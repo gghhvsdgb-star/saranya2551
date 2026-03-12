@@ -1,0 +1,4 @@
+.content{
+     dispiay: grid;
+     ::grid-tamplate-columns: 25% 75%;
+}
